@@ -1,7 +1,7 @@
 # import the dependencies
 from fastapi import FastAPI
 from pydantic import BaseModel, Field
-
+from pathlib import Path
 
 import joblib
 import pandas as pd
