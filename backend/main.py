@@ -9,7 +9,10 @@ import pandas as pd
 
 
 # locate and load the trained pipeline
-model = joblib.load("./model/titanic_pipeline.pkl")
+BASE_DIR = Path(__file__).resolve().parent
+MODEL_PATH = BASE_DIR / "model" / "titanic_pipeline.pkl"
+
+model = joblib.load(MODEL_PATH)
 
 
 
