@@ -1,5 +1,17 @@
-frontend/.env
-backend/__pycache__/
-backend/venv/
-.vercel
+
+# Environment variables and secrets
+.env
 .env*
+!.env.example
+
+# Python
+backend/venv/
+backend/__pycache__/
+__pycache__/
+*.py[cod]
+
+# Vercel
+.vercel/
+
+# Node
+frontend/node_modules/
