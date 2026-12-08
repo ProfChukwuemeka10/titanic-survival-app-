@@ -6,7 +6,7 @@ from dotenv import load_dotenv
 load_dotenv()
 
 # ---- Configuration (works on Streamlit Cloud + locally) ----
-API_URL = os.getenv("API_URL") or st.secrets.get("API_URL", None)
+API_URL = "https://titanic-survival-app-backend-sg3k.vercel.app"
 
 if not API_URL:
     st.error(
